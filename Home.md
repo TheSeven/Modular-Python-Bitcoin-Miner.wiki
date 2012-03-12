@@ -9,6 +9,7 @@ The Modular Python Bitcoin Miner is a very flexible mining software written in P
 * Worker hotplug support
 * Curses-based console UI
 * Configured through Python configuration file
+* Can easily handle clusters of tens of gigahashes, dependinding on the board type
 
 ## Supported devices
 
@@ -31,9 +32,10 @@ The Modular Python Bitcoin Miner is a very flexible mining software written in P
 
 ![MPBM v0.0.4 screenshot](http://img715.imageshack.us/img715/5480/clipboardertemp34470a9d.png)
 
-## IRC channel
+## Getting help
 
-[#mpbm on irc.freenode.net](http://webchat.freenode.net/?channels=mpbm)
+* IRC channel [#mpbm on irc.freenode.net](http://webchat.freenode.net/?channels=mpbm)
+* [Bitcointalk.org forum thread](https://bitcointalk.org/index.php?topic=62823.0)
 
 ## Donations
 
