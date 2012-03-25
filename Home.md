@@ -7,8 +7,8 @@ The Modular Python Bitcoin Miner is a very flexible mining software written in P
 * Multi-pool support (load balancing or failover, configurable)
 * Multi-worker support
 * Worker hotplug support
-* Curses-based console UI
-* Configured through Python configuration file
+* Web interface
+* All UI functions available through JSON API
 * Can easily handle clusters of tens of gigahashes, dependinding on the board type
 
 ## Supported devices
@@ -16,11 +16,16 @@ The Modular Python Bitcoin Miner is a very flexible mining software written in P
 * Simple RS232-based interface, as a starting point for interface developers
 * X6500 FPGA mining board (no need for D2XX driver!)
 * Icarus board
+* ZTEX boards
+* Butterfly Labs (BFL) BitFORCE Single
 * ...more to follow!
 * Feel free to implement your own one!
 
 ## News
 
+* 2012-03-26: v0.1.0beta released
+* 2012-03-22: Testing branch almost ready to be released for production use
+* 2012-03-21: Added ztex board support to testing branch
 * 2012-02-09: Added experimental support for Icarus board
 * 2012-02-06: Initial public beta release (v0.0.4beta)
 
@@ -30,7 +35,8 @@ The Modular Python Bitcoin Miner is a very flexible mining software written in P
 
 ## Screenshots
 
-![MPBM v0.0.4 screenshot](http://img715.imageshack.us/img715/5480/clipboardertemp34470a9d.png)
+![MPBM v0.1.0 screenshot](http://i.imgur.com/jBi2a.png?1)
+([Large version](http://i.imgur.com/jBi2a.png))
 
 ## Getting help
 
