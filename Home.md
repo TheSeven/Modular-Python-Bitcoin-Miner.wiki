@@ -20,6 +20,7 @@ The Modular Python Bitcoin Miner is a very flexible mining software written in P
 * Butterfly Labs (BFL) BitFORCE Single
 * ...more to follow!
 * Feel free to implement your own one!
+* Board vendors: Contact [TheSeven](https://bitcointalk.org/index.php?action=profile;u=15929) with an offer (e.g. a board for testing) if you want your board to be added!
 
 ## News
 
