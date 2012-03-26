@@ -38,7 +38,7 @@ The Modular Python Bitcoin Miner is a very flexible mining software written in P
 
 ## Documentation / Howtos
 
-* Coming soon
+* Coming soon...
 
 ## Download / Source code
 
