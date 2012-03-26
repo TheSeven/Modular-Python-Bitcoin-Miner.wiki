@@ -25,6 +25,7 @@ The Modular Python Bitcoin Miner is a very flexible mining software written in P
 ## Screenshots
 
 ![MPBM v0.1.0 screenshot](http://i.imgur.com/jBi2a.png?1)
+
 ([Large version](http://i.imgur.com/jBi2a.png))
 
 ## News
