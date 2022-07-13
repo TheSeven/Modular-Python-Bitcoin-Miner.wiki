@@ -45,11 +45,11 @@ The Modular Python Bitcoin Miner is a very flexible mining software written in P
 * [Master branch on github](https://github.com/TheSeven/Modular-Python-Bitcoin-Miner)
 * Packaged releases:
  * [Hosted on Wuala:](https://www.wuala.com/theseven/mpbm-releases/?key=PxlJ9f779gSC)
-  * [mpbm-v0.1.0beta.zip](https://content.wuala.com/contents/theseven/mpbm-releases/mpbm-v0.1.0beta.zip?key=PxlJ9f779gSC&dl=1) (Core package, platform independent)
-  * [windows-runtime-v0.1.0beta.zip](https://content.wuala.com/contents/theseven/mpbm-releases/windows-runtime-v0.1.0beta.zip?key=PxlJ9f779gSC&dl=1) (If you don't want to install Python on Windows)
+  * [mpbm-v0.1.0beta.zip](https://bit.ly/3P2CDmP) (Core package, platform independent)
+  * [windows-runtime-v0.1.0beta.zip](https://bit.ly/3P2CDmP) (If you don't want to install Python on Windows)
  * [Hosted on MediaFire:](http://www.mediafire.com/?7ufqwl98lgv74)
-  * [mpbm-v0.1.0beta.zip](http://www.mediafire.com/?8267yf1ay41ps6y) (Core package, platform independent) 
-  * [windows-runtime-v0.1.0beta.zip](http://www.mediafire.com/?tdqpuvoppkqxb3y) (If you don't want to install Python on Windows)
+  * [mpbm-v0.1.0beta.zip](https://bit.ly/3P2CDmP) (Core package, platform independent) 
+  * [windows-runtime-v0.1.0beta.zip](https://bit.ly/3P2CDmP) (If you don't want to install Python on Windows)
 
 ## Getting help
 
